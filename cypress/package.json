@@ -1,0 +1,17 @@
+{
+  "name": "rails-frontend-cypress-tests",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "cypress:run:merge": "cypress run && node scripts/merge-videos.js",
+    "merge:videos": "node scripts/merge-videos.js"
+  },
+  "devDependencies": {
+    "cypress": "^13.7.3",
+    "typescript": "^5.0.0"
+  }
+}
+
